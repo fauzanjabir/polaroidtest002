@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+
+html, body {
+  background-color: #0d0d0d;
+  color: #f5f0e8;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.film-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #f5a623 #1a1a1a;
+}
+.film-scroll::-webkit-scrollbar { height: 4px; }
+.film-scroll::-webkit-scrollbar-track { background: #1a1a1a; }
+.film-scroll::-webkit-scrollbar-thumb { background: #f5a623; border-radius: 2px; }
+
+.thirds-grid {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px);
+  background-size: 33.33% 33.33%;
+}
+
+.polaroid-paper {
+  background: linear-gradient(135deg, #fdfcf8 0%, #f8f6f0 50%, #f5f3ec 100%);
+}
+
+.caption-font {
+  font-family: 'Dancing Script', cursive;
+}

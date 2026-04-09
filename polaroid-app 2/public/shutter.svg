@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Outer ring -->
+  <circle cx="50" cy="50" r="46" stroke="#3d2b1f" stroke-width="3"/>
+  <!-- Chrome button body -->
+  <circle cx="50" cy="50" r="38">
+    <animate attributeName="r" values="38;37;38" dur="0.2s" begin="click" fill="freeze"/>
+  </circle>
+  <!-- Shutter blades (6-blade iris) -->
+  <g transform="translate(50,50)">
+    <ellipse rx="10" ry="24" transform="rotate(0)" fill="#1a1a1a" opacity="0.7"/>
+    <ellipse rx="10" ry="24" transform="rotate(60)" fill="#1a1a1a" opacity="0.7"/>
+    <ellipse rx="10" ry="24" transform="rotate(120)" fill="#1a1a1a" opacity="0.7"/>
+  </g>
+  <!-- Center circle -->
+  <circle cx="50" cy="50" r="12" fill="#2a2a2a"/>
+  <circle cx="50" cy="50" r="6" fill="#1a1a1a"/>
+  <!-- Highlight -->
+  <ellipse cx="38" cy="36" rx="8" ry="5" fill="white" opacity="0.25" transform="rotate(-15, 38, 36)"/>
+</svg>
